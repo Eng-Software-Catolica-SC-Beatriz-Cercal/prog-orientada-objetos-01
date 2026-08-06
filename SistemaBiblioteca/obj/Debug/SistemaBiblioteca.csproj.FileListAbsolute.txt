@@ -1,0 +1,8 @@
+C:\Users\beatriz.cachoeira\Downloads\poo_beatriz\SistemaBiblioteca\bin\Debug\SistemaBiblioteca.exe.config
+C:\Users\beatriz.cachoeira\Downloads\poo_beatriz\SistemaBiblioteca\bin\Debug\SistemaBiblioteca.exe
+C:\Users\beatriz.cachoeira\Downloads\poo_beatriz\SistemaBiblioteca\bin\Debug\SistemaBiblioteca.pdb
+C:\Users\beatriz.cachoeira\Downloads\poo_beatriz\SistemaBiblioteca\obj\Debug\SistemaBiblioteca.csproj.AssemblyReference.cache
+C:\Users\beatriz.cachoeira\Downloads\poo_beatriz\SistemaBiblioteca\obj\Debug\SistemaBiblioteca.csproj.CoreCompileInputs.cache
+C:\Users\beatriz.cachoeira\Downloads\poo_beatriz\SistemaBiblioteca\obj\Debug\SistemaBiblioteca.exe
+C:\Users\beatriz.cachoeira\Downloads\poo_beatriz\SistemaBiblioteca\obj\Debug\SistemaBiblioteca.pdb
+C:\Users\beatriz.cachoeira\Downloads\poo_beatriz\SistemaBiblioteca\obj\Debug\SistemaBiblioteca.exe.config
