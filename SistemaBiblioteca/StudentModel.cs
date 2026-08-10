@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace SistemaBiblioteca //nome do sistema
 {
-    internal class BookModel
+    internal class StudentModel
     {
 
         //
@@ -21,7 +21,7 @@ namespace SistemaBiblioteca //nome do sistema
         //
         // operacoes / metodos
         //
-        public BookModel(string enrollment, string name, string email, string phone) //variavel assinatura do metodo
+        public StudentModel(string enrollment, string name, string email, string phone) //variavel assinatura do metodo
 
         {
             this.enrollment = enrollment;
