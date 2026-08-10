@@ -25,6 +25,21 @@ namespace SistemaBiblioteca
 
             Console.SetCursorPosition(10, 7);
             Console.WriteLine("Titulo : " + livro3.title);
+
+             //e define seus respectivos dados
+            StudentModel student1 = new StudentModel("001", "Ana Clara", "anaclara@gmail.com", "98844-1234");
+            StudentModel student2 = new StudentModel("002", "Mateus Silva", "mateussilva@gmail.com", "34467-0098");
+            StudentModel student3 = new StudentModel("003","Maria Joana", "mariajoana@gmail.com", "23356-9976");
+
+            //Mostra os dados dos dois livros
+            Console.SetCursorPosition(11, 5);
+            Console.WriteLine("Nome : " + student1.name);
+
+            Console.SetCursorPosition(11, 6);
+            Console.WriteLine("Nome : " + student2.name);
+
+            Console.SetCursorPosition(11, 7);
+            Console.WriteLine("Nome : " + student3.name);
         }
     }
 }
